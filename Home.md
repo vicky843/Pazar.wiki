@@ -1,0 +1,2 @@
+Welcome to the Pazar wiki!
+                          "Pazar" is the Roman-alphabet transliteration of the Greek word “παζάρι”, which translates to “bazaar” in English. Coincidentally, “Pazar” sounds like the word “bazaar”
